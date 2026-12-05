@@ -154,7 +154,7 @@ jobs:
           config: ${{ fromJSON(toJSON(matrix)).source }}
           source-date-epoch: ${{ steps.snapshot-date.outputs.epoch }}
           keyring-append: ${{ github.workspace }}/melange.rsa.pub
-      - uses: chainguard-images/actions/apko-build@edc551933ef2b49e50c15b002716f74e303108d2 # v1.0.41
+      - uses: chainguard-images/actions/apko-build@39d5c9517c8cc21573588efebf53b7eafb459171 # v1.0.42
         id: build-with-signing-key-local
         name: apko build-with-signing-key local
         if: ${{ fromJSON(toJSON(matrix)).melangeConfigs != null && github.ref != 'refs/heads/main' }}
@@ -171,7 +171,7 @@ jobs:
           tag: ${{ fromJSON(toJSON(matrix)).destination }}
           config: ${{ fromJSON(toJSON(matrix)).source }}
           source-date-epoch: ${{ steps.snapshot-date.outputs.epoch }}
-      - uses: chainguard-images/actions/apko-build@edc551933ef2b49e50c15b002716f74e303108d2 # v1.0.41
+      - uses: chainguard-images/actions/apko-build@39d5c9517c8cc21573588efebf53b7eafb459171 # v1.0.42
         if: ${{ fromJSON(toJSON(matrix)).melangeConfigs == null && github.ref != 'refs/heads/main' }}
         id: build-local
         name: apko build local
