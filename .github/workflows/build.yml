@@ -137,7 +137,7 @@ jobs:
         run: |
           TAG="$DESTINATION"
           echo "tag=$TAG" >> $GITHUB_OUTPUT
-      - uses: chainguard-dev/actions/melange-build-pkg@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
+      - uses: chainguard-dev/actions/melange-build-pkg@eb10cf748eddaeeef43f501a721d60a34ab90e1a # v1.8.7
         name: melange apk build
         if: ${{ fromJSON(toJSON(matrix)).melangeConfigs != null }}
         with:
