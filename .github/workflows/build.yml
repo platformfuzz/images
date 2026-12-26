@@ -125,7 +125,7 @@ jobs:
           echo name=date::$(date -u +%Y%m%d) >> $GITHUB_OUTPUT
           echo name=epoch::$(date -u +%s) >> $GITHUB_OUTPUT
         shell: bash
-      - uses: chainguard-dev/actions/melange-keygen@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
+      - uses: chainguard-dev/actions/melange-keygen@eb10cf748eddaeeef43f501a721d60a34ab90e1a # v1.8.7
         name: melange generate signing keypair
         if: ${{ fromJSON(toJSON(matrix)).melangeConfigs != null }}
         with:
